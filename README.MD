@@ -14,7 +14,6 @@ A collection of beginner-friendly JavaScript projects built while learning DOM m
 | 🎲 Random Dice Roll | Random dice generator | Coming Soon |
 | 💳 Payment Mode | Payment method selection UI | Coming Soon |
 | 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | Coming Soon |
-| 🧮 Scientific Calculator | Responsive calculator | Coming Soon |
 
 ---
 
