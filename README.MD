@@ -10,10 +10,10 @@ A collection of beginner-friendly JavaScript projects built while learning DOM m
 
 | Project | Description | Live Demo |
 |---------|-------------|----------|
-| 🎯 Guess The Number | Number guessing game with score tracking | https://sl1nk.com/7t77pa3|
-| 🎲 Random Dice Roll | Random dice generator | https://itsabubakar786.github.io/Javascript_mini_Projects/random_roll/ |
-| 💳 Payment Mode | Payment method selection UI | Coming Soon |
-| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | Coming Soon |
+| 🎯 Guess The Number | Number guessing game with score tracking | https://sl1nk.com/numbers-guessing |
+| 🎲 Random Dice Roll | Random dice generator | https://sl1nk.com/random-roll |
+| 💳 Payment Mode | Payment method selection UI | https://l1nq.com/payment-mode |
+| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | https://l1nq.com/temprature-converter |
 
 ---
 
