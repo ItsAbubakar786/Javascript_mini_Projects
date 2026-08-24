@@ -1,7 +1,8 @@
 <h1 align="center">🚀 JavaScript Mini Projects</h1>
 
 <p align="center">
-A collection of beginner-friendly JavaScript projects built while learning DOM manipulation, events, functions and core JavaScript concepts.
+  A collection of beginner-friendly JavaScript projects built while learning
+  DOM manipulation, events, functions, and core JavaScript concepts.
 </p>
 
 ---
@@ -9,73 +10,47 @@ A collection of beginner-friendly JavaScript projects built while learning DOM m
 ## 📌 Projects Included
 
 | Project | Description | Live Demo |
-|---------|-------------|----------|
-| 🎯 Guess The Number | Number guessing game with score tracking | https://itsabubakar786.github.io/Javascript_mini_Projects/number_guess/ |
-| 🎲 Random Dice Roll | Random dice generator | https://sl1nk.com/random-roll |
-| 💳 Payment Mode | Payment method selection UI | https://l1nq.com/payment-mode |
-| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | https://l1nq.com/temprature-converter |
-| 🎲 Random Dice Roll | Random dice generator | Coming Soon |
-| 💳 Payment Mode | Payment method selection UI | Coming Soon |
-| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter |Coming Soon |
-| 🎲 Dice Roller | Roll one or multiple dice with visual dice faces | ✅ |
-
+|---------|-------------|-----------|
+| 🎯 Guess The Number | Number guessing game with score tracking | [Live Demo](https://sl1nk.com/numbers-guessing) |
+| 🎲 Dice Roller | Roll one or multiple dice with visual dice faces | Coming Soon |
+| 🎲 Random Dice Roll | Random dice generator | [Live Demo](https://sl1nk.com/random-roll) |
+| 💳 Payment Mode | Payment method selection UI | [Live Demo](https://l1nq.com/payment-mode) |
+| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | [Live Demo](https://l1nq.com/temprature-converter) |
 
 ---
 
-## 🛠 Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript (ES6)
+- JavaScript
 - DOM Manipulation
+- JavaScript Events
 
 ---
 
-## 📚 Concepts Practiced
+## 🎯 Learning Goals
 
-- Variables
-- Functions
-- Events
-- Loops
-- Conditions
-- Math Object
-- Arrays
-- Random Numbers
-- DOM Manipulation
-- Event Listeners
-- Random Number Generation
-- User Input Handling
+These projects were created to practice:
+
+- DOM manipulation
+- Event handling
+- JavaScript functions
+- Conditional statements
+- User input handling
+- Random number generation
+- Basic UI interactions
 
 ---
 
-## 📷 Screenshots
+## 📂 Project Structure
 
-### 🎯 Guess The Number
-
-<p align="center">
-<img src="number_guess/guessnum.PNG" width="700">
-</p>
+Each project is organized in its own folder with the required HTML, CSS, JavaScript, and assets.
 
 ---
 
-## 🚀 How to Run
+## 👨‍💻 Author
 
-```bash
-git clone https://github.com/ItsAbubakar786/javascript-mini-projects.git
+**Abubakar**
 
-cd javascript-mini-projects
-```
-
-Open any project's `index.html` in your browser.
-
----
-
-## 🎯 Purpose
-
-These projects were built to strengthen my JavaScript fundamentals before moving to React and full-stack development.
-
----
-
-## ⭐ If you like this repository
-
-Give it a ⭐ and feel free to explore the projects.
+Learning JavaScript by building practical mini projects.
