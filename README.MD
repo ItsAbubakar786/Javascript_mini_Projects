@@ -10,7 +10,7 @@ A collection of beginner-friendly JavaScript projects built while learning DOM m
 
 | Project | Description | Live Demo |
 |---------|-------------|----------|
-| 🎯 Guess The Number | Number guessing game with score tracking | https://sl1nk.com/numbers-guessing |
+| 🎯 Guess The Number | Number guessing game with score tracking | https://itsabubakar786.github.io/Javascript_mini_Projects/number_guess/ |
 | 🎲 Random Dice Roll | Random dice generator | https://sl1nk.com/random-roll |
 | 💳 Payment Mode | Payment method selection UI | https://l1nq.com/payment-mode |
 | 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | https://l1nq.com/temprature-converter |
