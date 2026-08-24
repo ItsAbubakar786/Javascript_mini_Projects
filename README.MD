@@ -14,6 +14,11 @@ A collection of beginner-friendly JavaScript projects built while learning DOM m
 | 🎲 Random Dice Roll | Random dice generator | https://sl1nk.com/random-roll |
 | 💳 Payment Mode | Payment method selection UI | https://l1nq.com/payment-mode |
 | 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | https://l1nq.com/temprature-converter |
+| 🎲 Random Dice Roll | Random dice generator | Coming Soon |
+| 💳 Payment Mode | Payment method selection UI | Coming Soon |
+| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter |Coming Soon |
+| 🎲 Dice Roller | Roll one or multiple dice with visual dice faces | ✅ |
+
 
 ---
 
@@ -33,10 +38,13 @@ A collection of beginner-friendly JavaScript projects built while learning DOM m
 - Events
 - Loops
 - Conditions
+- Math Object
 - Arrays
 - Random Numbers
 - DOM Manipulation
 - Event Listeners
+- Random Number Generation
+- User Input Handling
 
 ---
 
