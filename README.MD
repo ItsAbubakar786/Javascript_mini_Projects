@@ -11,11 +11,11 @@
 
 | Project | Description | Live Demo |
 |---------|-------------|-----------|
-| 🎯 Guess The Number | Number guessing game with score tracking | [Live Demo](https://sl1nk.com/numbers-guessing) |
-| 🎲 Dice Roller | Roll one or multiple dice with visual dice faces | Coming Soon |
-| 🎲 Random Dice Roll | Random dice generator | [Live Demo](https://sl1nk.com/random-roll) |
-| 💳 Payment Mode | Payment method selection UI | [Live Demo](https://l1nq.com/payment-mode) |
-| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | [Live Demo](https://l1nq.com/temprature-converter) |
+| 🎯 Guess The Number | Number guessing game with score tracking | [Live Demo](https://itsabubakar786.github.io/Javascript_mini_Projects/Dice_Roller/) |
+| 🎲 Dice Roller | Roll one or multiple dice with visual dice faces | [Live Demo](https://itsabubakar786.github.io/Javascript_mini_Projects/number_guess/) |
+| 🎲 Random Dice Roll | Random dice generator | [Live Demo](https://itsabubakar786.github.io/Javascript_mini_Projects/payment%20mode) |
+| 💳 Payment Mode | Payment method selection UI | [Live Demo](https://itsabubakar786.github.io/Javascript_mini_Projects/random_roll) |
+| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | [Live Demo](https://itsabubakar786.github.io/Javascript_mini_Projects/temprature_convertor/) |
 
 ---
 
