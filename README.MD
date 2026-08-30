@@ -91,19 +91,21 @@ Javascript_mini_Projects/
 └── README.md
 
 ---
-
 ## ⭐ Support
 
--If you find these projects useful or interesting, feel free to
--⭐ star this repository and check out the live projects.
+If you find these projects useful, consider giving this repository a ⭐ Star.
 
--🚀 More projects coming soon!
+It helps me stay motivated to keep learning and building more projects.
+
+---
+
+## 📬 Connect With Me
+
+- 🔗 [GitHub](https://github.com/ItsAbubakar786)
+- 💼 [LinkedIn](https://www.linkedin.com/)
 
 ---
 
-## 📬 Connect
-
-- GitHub: [ItsAbubakar786](https://github.com/ItsAbubakar786)
-- LinkedIn: [Abubakar](https://www.linkedin.com/in/abubakar987/)
-
----
+<p align="center">
+  Built with ❤️ while learning JavaScript.
+</p>
