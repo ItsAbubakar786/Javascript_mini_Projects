@@ -89,3 +89,19 @@ Javascript_mini_Projects/
 ├── index.html
 ├── style.css
 └── README.md
+
+---
+
+## ⭐ Support
+
+If you find these projects useful or interesting, feel free to
+⭐ star this repository and check out the live projects.
+
+🚀 More projects coming soon!
+
+---
+
+## 📬 Connect
+
+- GitHub: [ItsAbubakar786](https://github.com/ItsAbubakar786)
+- LinkedIn: [Abubakar](https://www.linkedin.com/in/abubakar987/)
