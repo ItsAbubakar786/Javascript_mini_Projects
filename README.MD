@@ -1,80 +1,65 @@
 <h1 align="center">🚀 JavaScript Mini Projects</h1>
 
 <p align="center">
-  A collection of beginner-friendly JavaScript projects built while learning
-  JavaScript, DOM manipulation, events, functions, and interactive UI development.
+  Beginner-friendly JavaScript projects built while learning
+  JavaScript, DOM manipulation, events, and interactive UI development.
 </p>
 
 <p align="center">
-
   🚀 <a href="https://itsabubakar786.github.io/Javascript_mini_Projects/">
-    <b>Click Here to View All Live Projects</b>
+    <b>View All Live Projects →</b>
   </a>
-
 </p>
 
 ---
 
 ## 📌 About
 
-This repository contains a collection of small and practical JavaScript projects
-created while learning and improving my web development skills.
-
-Each project focuses on a specific JavaScript concept and is built with
-HTML, CSS, and JavaScript.
+A collection of small and practical JavaScript projects created to
+practice web development and strengthen JavaScript fundamentals.
 
 ---
 
-## 🚀 Projects Included
+## 🚀 Projects
 
 | Project | Description |
 |---|---|
-| 🎯 Guess The Number | Number guessing game with score tracking |
-| 🎲 Dice Roller | Roll one or multiple dice with visual results |
+| 🎯 Guess The Number | Number guessing game |
+| 🎲 Dice Roller | Roll one or multiple dice |
 | 🎲 Random Dice Roll | Random dice generator |
-| 💳 Payment Mode | Interactive payment method selection |
+| 💳 Payment Mode | Interactive payment selection |
 | 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter |
-| 🔐 Random Password | Customizable random password generator |
+| 🔐 Random Password | Customizable password generator |
 
 ### 🌐 Live Projects
 
-👉 **[Click here to see all live projects](https://itsabubakar786.github.io/Javascript_mini_Projects/)**
+👉 [**Click here to see all live projects**](https://itsabubakar786.github.io/Javascript_mini_Projects/)
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 - DOM Manipulation
 - JavaScript Events
-- Functions
-- Conditional Statements
-- User Input
-- Random Number Generation
+- Functions & Conditional Logic
 
 ---
 
 ## 🎯 Learning Goals
 
-These projects were created to practice:
-
 - DOM manipulation
 - Event handling
-- JavaScript functions
-- Conditional statements
-- User input handling
+- User input
+- Functions
 - Random number generation
-- Basic UI interactions
-- Connecting HTML, CSS and JavaScript
+- Interactive UI development
 
 ---
 
 ## 📂 Project Structure
-
-Each project is organized in its own folder with the required
-HTML, CSS, and JavaScript files.
 
 ```text
 Javascript_mini_Projects/
@@ -89,23 +74,3 @@ Javascript_mini_Projects/
 ├── index.html
 ├── style.css
 └── README.md
-
----
-## ⭐ Support
-
-If you find these projects useful, consider giving this repository a ⭐ Star.
-
-It helps me stay motivated to keep learning and building more projects.
-
----
-
-## 📬 Connect With Me
-
-- 🔗 [GitHub](https://github.com/ItsAbubakar786)
-- 💼 [LinkedIn](https://www.linkedin.com/)
-
----
-
-<p align="center">
-  Built with ❤️ while learning JavaScript.
-</p>
