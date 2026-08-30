@@ -1,155 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JS Mini Projects</title>
-    <meta
-      name="description"
-      content="Landing page for a collection of JavaScript mini projects."
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="topbar">
-      <div class="container nav">
-        <div class="brand">JS<span>Mini</span></div>
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Mini Projects</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">JS Mini</div>
+
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
         </nav>
-      </div>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="container hero-grid">
-          <div class="hero-text">
-            <p class="eyebrow">Beginner JavaScript Playground</p>
-            <h1>Mini projects built to learn, test, and improve your web skills.</h1>
-            <p class="lead">
-              Explore a collection of interactive JavaScript apps covering number
-              guessing, dice rolling, money selection, password tools, and more.
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p class="badge">BEGINNER JAVASCRIPT PLAYGROUND</p>
+
+            <h1>
+                Mini projects built to
+                <span>learn, test, and improve</span>
+                your web skills.
+            </h1>
+
+            <p class="description">
+                Explore a collection of interactive JavaScript projects
+                covering number guessing, dice rolling, payment selection,
+                password generation, temperature conversion, and more.
             </p>
-            <div class="cta-row">
-              <a class="btn btn-primary" href="#projects">View Projects</a>
-              <a class="btn btn-secondary" href="#about">Learn More</a>
-            </div>
-          </div>
 
-          <div class="hero-panel" aria-label="Project stats">
-            <div class="stat-box">
-              <strong>6</strong>
-              <span>Projects</span>
-            </div>
-            <div class="stat-box">
-              <strong>HTML</strong>
-              <span>CSS</span>
-            </div>
-            <div class="stat-box">
-              <strong>JS</strong>
-              <span>DOM</span>
-            </div>
-          </div>
+            <a href="#projects" class="hero-button">
+                Explore Projects →
+            </a>
+
         </div>
-      </section>
 
-      <section id="projects" class="projects">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">Project Collection</p>
-            <h2>Explore the mini apps</h2>
-          </div>
 
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="icon">🎯</div>
-              <h3>Guess the Number</h3>
-              <p>Test your logic and see how quickly you can find the hidden number.</p>
-              <div class="tags">
-                <span>Game</span>
-                <span>Logic</span>
-              </div>
-              <a href="number_guess/index.html" target="_blank" rel="noreferrer">Open project</a>
-            </article>
+        <div class="hero-stats">
 
-            <article class="project-card">
-              <div class="icon">🎲</div>
-              <h3>Dice Roller</h3>
-              <p>Roll one or more dice and instantly view the result on the page.</p>
-              <div class="tags">
-                <span>Random</span>
-                <span>UI</span>
-              </div>
-              <a href="Dice_Roller/index.html" target="_blank" rel="noreferrer">Open project</a>
-            </article>
+            <div class="stat">
+                <h2>6</h2>
+                <p>Projects</p>
+            </div>
 
-            <article class="project-card">
-              <div class="icon">🎲</div>
-              <h3>Random Dice Roll</h3>
-              <p>Generate fast random dice results with a clean, simple interactive design.</p>
-              <div class="tags">
-                <span>Random</span>
-                <span>JS</span>
-              </div>
-              <a href="random_roll/index.html" target="_blank" rel="noreferrer">Open project</a>
-            </article>
+            <div class="stat">
+                <h2>HTML</h2>
+                <p>CSS</p>
+            </div>
 
-            <article class="project-card">
-              <div class="icon">💳</div>
-              <h3>Payment Mode</h3>
-              <p>Select a payment method and react to user choices with interactive inputs.</p>
-              <div class="tags">
-                <span>Checkbox</span>
-                <span>Forms</span>
-              </div>
-              <a href="payment%20mode/index.html" target="_blank" rel="noreferrer">Open project</a>
-            </article>
+            <div class="stat">
+                <h2>JS</h2>
+                <p>DOM</p>
+            </div>
 
-            <article class="project-card">
-              <div class="icon">🌡️</div>
-              <h3>Temperature Converter</h3>
-              <p>Convert between Celsius, Fahrenheit, and Kelvin within a clean dashboard.</p>
-              <div class="tags">
-                <span>Calculator</span>
-                <span>Math</span>
-              </div>
-              <a href="temprature_convertor/index.html" target="_blank" rel="noreferrer">Open project</a>
-            </article>
-
-            <article class="project-card">
-              <div class="icon">🔐</div>
-              <h3>Random Password</h3>
-              <p>Create secure passwords with simple JavaScript logic and generator controls.</p>
-              <div class="tags">
-                <span>Security</span>
-                <span>Generator</span>
-              </div>
-              <a href="randome-password/index.html" target="_blank" rel="noreferrer">Open project</a>
-            </article>
-          </div>
         </div>
-      </section>
 
-      <section id="about" class="about">
-        <div class="container about-box">
-          <div>
-            <p class="eyebrow">Why these projects?</p>
-            <h2>Built for learning JavaScript fundamentals</h2>
-          </div>
-          <p>
-            Each project focuses on practical web development skills like DOM
-            manipulation, event handling, conditional logic, random generation,
-            form interaction, and responsive UI design.
-          </p>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+
+        <div class="section-heading">
+            <p>MY WORK</p>
+            <h2>JavaScript Mini Projects</h2>
         </div>
-      </section>
-    </main>
 
-    <footer class="footer">
-      <div class="container">
-        <p>© 2026 JavaScript Mini Projects</p>
-      </div>
+
+        <div class="projects-grid">
+
+
+            <!-- Guess The Number -->
+            <div class="project-card">
+
+                <div class="project-icon">🎯</div>
+
+                <h3>Guess The Number</h3>
+
+                <p>
+                    Test your luck and see how quickly you can
+                    find the hidden number.
+                </p>
+
+                <div class="tags">
+                    <span>Game</span>
+                    <span>Logic</span>
+                </div>
+
+                <a href="number_guess/index.html">
+                    Open project →
+                </a>
+
+            </div>
+
+
+            <!-- Dice Roller -->
+            <div class="project-card">
+
+                <div class="project-icon">🎲</div>
+
+                <h3>Dice Roller</h3>
+
+                <p>
+                    Roll one or multiple dice and instantly
+                    view the result on the page.
+                </p>
+
+                <div class="tags">
+                    <span>Random</span>
+                    <span>UI</span>
+                </div>
+
+                <a href="Dice_Roller/index.html">
+                    Open project →
+                </a>
+
+            </div>
+
+
+            <!-- Random Dice Roll -->
+            <div class="project-card">
+
+                <div class="project-icon">🎲</div>
+
+                <h3>Random Dice Roll</h3>
+
+                <p>
+                    Generate a random dice result with a simple
+                    interactive interface.
+                </p>
+
+                <div class="tags">
+                    <span>Random</span>
+                    <span>JS</span>
+                </div>
+
+                <a href="random_roll/index.html">
+                    Open project →
+                </a>
+
+            </div>
+
+
+            <!-- Payment Mode -->
+            <div class="project-card">
+
+                <div class="project-icon">💳</div>
+
+                <h3>Payment Mode</h3>
+
+                <p>
+                    Select a payment method and interact with
+                    different payment options.
+                </p>
+
+                <div class="tags">
+                    <span>Choices</span>
+                    <span>Forms</span>
+                </div>
+
+                <a href="payment%20mode/index.html">
+                    Open project →
+                </a>
+
+            </div>
+
+
+            <!-- Temperature Converter -->
+            <div class="project-card">
+
+                <div class="project-icon">🌡️</div>
+
+                <h3>Temperature Converter</h3>
+
+                <p>
+                    Convert between Celsius, Fahrenheit and
+                    Kelvin with an interactive interface.
+                </p>
+
+                <div class="tags">
+                    <span>Calculator</span>
+                    <span>Math</span>
+                </div>
+
+                <a href="temperature_converter/index.html">
+                    Open project →
+                </a>
+
+            </div>
+
+
+            <!-- Random Password -->
+            <div class="project-card">
+
+                <div class="project-icon">🔐</div>
+
+                <h3>Random Password</h3>
+
+                <p>
+                    Generate secure random passwords with
+                    customizable character options.
+                </p>
+
+                <div class="tags">
+                    <span>Security</span>
+                    <span>Generator</span>
+                </div>
+
+                <a href="randome-password/index.html">
+                    Open project →
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
+        <p>ABOUT</p>
+
+        <h2>Learning JavaScript by building.</h2>
+
+        <p>
+            These projects are built while learning JavaScript,
+            DOM manipulation, events, functions, and basic web
+            development concepts.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Abubakar | JavaScript Mini Projects
+        </p>
+
     </footer>
-  </body>
+
+
+</body>
 </html>

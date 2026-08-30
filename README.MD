@@ -2,20 +2,43 @@
 
 <p align="center">
   A collection of beginner-friendly JavaScript projects built while learning
-  DOM manipulation, events, functions, and core JavaScript concepts.
+  JavaScript, DOM manipulation, events, functions, and interactive UI development.
+</p>
+
+<p align="center">
+
+  🚀 <a href="https://itsabubakar786.github.io/Javascript_mini_Projects/">
+    <b>Click Here to View All Live Projects</b>
+  </a>
+
 </p>
 
 ---
 
-## 📌 Projects Included
+## 📌 About
 
-| Project | Description | Live Demo |
-|---------|-------------|-----------|
-| 🎯 Guess The Number | Number guessing game with score tracking | [Live Demo](https://sl1nk.com/numbers-guessing) |
-| 🎲 Dice Roller | Roll one or multiple dice with visual dice faces | Coming Soon |
-| 🎲 Random Dice Roll | Random dice generator | [Live Demo](https://sl1nk.com/random-roll) |
-| 💳 Payment Mode | Payment method selection UI | [Live Demo](https://l1nq.com/payment-mode) |
-| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter | [Live Demo](https://l1nq.com/temprature-converter) |
+This repository contains a collection of small and practical JavaScript projects
+created while learning and improving my web development skills.
+
+Each project focuses on a specific JavaScript concept and is built with
+HTML, CSS, and JavaScript.
+
+---
+
+## 🚀 Projects Included
+
+| Project | Description |
+|---|---|
+| 🎯 Guess The Number | Number guessing game with score tracking |
+| 🎲 Dice Roller | Roll one or multiple dice with visual results |
+| 🎲 Random Dice Roll | Random dice generator |
+| 💳 Payment Mode | Interactive payment method selection |
+| 🌡️ Temperature Converter | Celsius, Fahrenheit & Kelvin converter |
+| 🔐 Random Password | Customizable random password generator |
+
+### 🌐 Live Projects
+
+👉 **[Click here to see all live projects](https://itsabubakar786.github.io/Javascript_mini_Projects/)**
 
 ---
 
@@ -26,6 +49,10 @@
 - JavaScript
 - DOM Manipulation
 - JavaScript Events
+- Functions
+- Conditional Statements
+- User Input
+- Random Number Generation
 
 ---
 
@@ -40,17 +67,25 @@ These projects were created to practice:
 - User input handling
 - Random number generation
 - Basic UI interactions
+- Connecting HTML, CSS and JavaScript
 
 ---
 
 ## 📂 Project Structure
 
-Each project is organized in its own folder with the required HTML, CSS, JavaScript, and assets.
+Each project is organized in its own folder with the required
+HTML, CSS, and JavaScript files.
 
----
-
-## 👨‍💻 Author
-
-**Abubakar**
-
-Learning JavaScript by building practical mini projects.
+```text
+Javascript_mini_Projects/
+│
+├── Dice_Roller/
+├── number_guess/
+├── payment mode/
+├── random_roll/
+├── randome-password/
+├── temperature_converter/
+│
+├── index.html
+├── style.css
+└── README.md
